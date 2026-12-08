@@ -231,6 +231,11 @@ var NOMOR="6289691599661"; // nomor WhatsApp dealer
 [].forEach.call(document.querySelectorAll("[data-wa]"),function(a){
 a.href="https://wa.me/"+NOMOR+"?text="+encodeURIComponent(a.getAttribute("data-wa"));
 a.target="_blank"; a.rel="noopener";
+  a.addEventListener("click", function(){
+  if(typeof fbq === "function"){
+    fbq("track", "Contact");
+  }
+});
 });
 })();
 </script>
