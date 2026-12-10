@@ -234,6 +234,7 @@ a.target="_blank"; a.rel="noopener";
   a.addEventListener("click", function(){
   if(typeof fbq === "function"){
     fbq("track", "Contact");
+    fbq("trackCustom", "WhatsAppClick");
   }
 });
 });
